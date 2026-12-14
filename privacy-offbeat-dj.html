@@ -12,6 +12,7 @@
   .updated { color: var(--dim); font-size: 0.9rem; margin-bottom: 2rem; }
   h2 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; color: var(--accent); }
   p { margin-bottom: 0.75rem; }
+  code { background: #1a1a24; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
   a { color: var(--accent); }
   .back { display: inline-block; margin-top: 2.5rem; color: var(--dim); text-decoration: none; }
   .back:hover { color: var(--accent); }
@@ -19,25 +20,44 @@
 </head>
 <body>
   <h1>offbeat dj Privacy Policy</h1>
-  <p class="updated">Last updated: October 21, 2026</p>
+  <p class="updated">Effective: December 14, 2026 &middot; App: offbeat dj (<code>com.muse.autodj</code>) &middot; Publisher: Pretty Decent LLC</p>
 
   <h2>No data collection</h2>
   <p>offbeat dj collects no personal data of any kind. No accounts, no analytics, no advertising, no tracking. Nothing leaves your device.</p>
 
   <h2>No network access</h2>
-  <p>The app declares no INTERNET permission and never opens a network connection. Everything the app does happens on your phone.</p>
+  <p>The app declares no <code>INTERNET</code> permission and never opens a network connection. Everything the app does happens on your phone.</p>
 
   <h2>On-device analysis only</h2>
-  <p>Song tempo, key, and energy are computed on your phone and cached on-device only. Deleting the app removes the cache.</p>
+  <p>Song tempo, key, energy, bass, and beat data are computed on your phone and cached on-device only. Deleting the app removes the cache.</p>
+
+  <h2>Music library access</h2>
+  <p>offbeat dj reads local audio files on your device (<code>READ_MEDIA_AUDIO</code> / <code>READ_EXTERNAL_STORAGE</code>) strictly to play, analyze, and organize your music library. Optional Sweep tag edits and file deletions always use Android's system confirmation dialogs.</p>
 
   <h2>Microphone permission</h2>
-  <p>offbeat dj asks for the microphone permission only because Android requires it for the on-device audio visualizer. The Android Visualizer API captures the audio output being played &mdash; it is not the microphone. Nothing is recorded, stored, or transmitted. The permission is only requested when you open the visualizer; saying no simply leaves the visuals off.</p>
+  <p>offbeat dj asks for the microphone permission (<code>RECORD_AUDIO</code>) only because Android requires it for the on-device audio visualizer. The Android Visualizer API captures the audio <em>output</em> being played &mdash; it is not the microphone. Nothing is recorded, stored, or transmitted. The permission is only requested when you open the visualizers or the equalizer's live bars; saying no simply leaves the visuals off.</p>
+
+  <h2>Camera permission (optional Labs feature)</h2>
+  <p>HandSwipe is an optional Labs feature that is off by default and requests front-camera permission (<code>CAMERA</code>) only if you enable it. It performs simple, low-resolution on-device brightness differencing to detect hand waves while the app is on screen. No photos or video are ever captured, stored, or transmitted, and the camera stops immediately when the app leaves the screen.</p>
+
+  <h2>Bluetooth permission</h2>
+  <p>Bluetooth access (<code>BLUETOOTH_CONNECT</code> / legacy <code>BLUETOOTH</code>) is used strictly on-device to recognize connected car stereos and audio devices for optional car autoplay and per-device playlist bindings. No Bluetooth device data leaves your device.</p>
+
+  <h2>Notifications and foreground services</h2>
+  <p>Notification (<code>POST_NOTIFICATIONS</code>) and foreground-service permissions (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>) are used only to keep music playing reliably in the background, display playback controls, and show local song-analysis progress. The app never sends marketing or remote push notifications.</p>
 
   <h2>Crash log</h2>
-  <p>If the app crashes, a stack trace is written to the app's external-files folder (<code>crash.log</code>) so it can be reported with a screenshot. It is never transmitted anywhere.</p>
+  <p>If the app crashes, a local stack trace is written to the app's private internal storage (<code>crash.log</code>) so it can be diagnosed on-device. It is never transmitted anywhere.</p>
+
+  <h2>Children</h2>
+  <p>offbeat dj is not directed at children and collects no data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy ever changes, the updated version will be posted at this address with a new effective date.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:pretty.decent.apps@gmail.com">pretty.decent.apps@gmail.com</a></p>
+  <p>Publisher: Pretty Decent LLC<br>
+  Questions about this policy: <a href="mailto:pretty.decent.apps@gmail.com">pretty.decent.apps@gmail.com</a> &middot; <a href="https://prettydecentapps.com">prettydecentapps.com</a></p>
 
   <a class="back" href="index.html">&larr; Pretty Decent Apps</a>
 </body>
